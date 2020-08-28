@@ -17,7 +17,7 @@ As a result, analysis, research, and modeling of new decentralized and mesh netw
 Previously, mesh networks have been implemented in several wireless protocols such as LoRa [3][4], Bluetooth [5], and ZigBee [6]. Mesh networking has been mainly implemented for PC grade hardware or for running on Linux operating systems [7][8]. All of these solutions require purchasing expensive PC grade hardware or new radio antennas. As of now, there is no software library that enables mesh networking on the mainstream IEEE 802.11 based WiFi radios used on cheap and low power IoT devices shown below [9].
 
 <p align="center">
-<img src="https://github.com/A5-015/capstone-proposal/raw/master/proposal/images/esp.png" height="400px" />
+<img src="https://github.com/A5-015/capstone-proposal/raw/master/proposal/images/esp.png" height="300px" />
 </p>
 
 Therefore, we have noticed a potential gap between available mesh networking solutions for IoT devices and practical needs. We realize that in order to take full advantage of mesh networking capabilities, engineers have to introduce new hardware into their systems. We propose a solution that creates an efficient mesh networking architecture for currently deployed devices without any major hardware upgrades to deployed systems.

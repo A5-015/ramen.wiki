@@ -6,3 +6,6 @@
 - https://github.com/logcabin/logcabin
 - https://raft.github.io/
 - http://thesecretlivesofdata.com/raft/
+
+### GitHub features related
+- https://docs.github.com/en/github/managing-your-work-on-github/about-milestones

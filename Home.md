@@ -13,9 +13,9 @@ Short project explanation
 - [ ] Another item
 
 ## Timeline
-| Deadline          | Milestone     | PR/Issue   |
-| ----------------- |:-------------:| ----------:|
-| 1 September 2020  | Something     | #1, #2, #4 |
+| Deadline          | Milestone                                                |  
+| ----------------- |:--------------------------------------------------------:|
+| 1 September 2020  | [v0.0.1](https://github.com/A5-015/capstone/milestone/1) |
 
 
 ## Literature Review

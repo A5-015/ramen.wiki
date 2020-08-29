@@ -1,15 +1,19 @@
-Short project explanation
+Short project explanation here
 
 ## Approach
+Like problem and raft stuff
 
 ## Code
+We can skip this for now
 
 ## Documentation
+We can skip this for now
 
 ## Detailed description
 
 ## Roadmap
-- [ ] Item
+- [ ] Build X
+- [ ] Ask someone X
 - [ ] Another item
 
 ## Timeline
@@ -22,7 +26,10 @@ Short project explanation
 See the group library at https://www.zotero.org/groups/2374248/a5-015/library
 
 ## Contact
+We can skip this for now
 
 ## Contributing
+We can skip this for now
 
 ## Reporting bugs
+We can skip this for now

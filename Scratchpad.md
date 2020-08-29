@@ -20,7 +20,7 @@ in the previous step
 ```
 #
 # Uncrustify Configuration File
-# File Created With UncrustifyX 0.2 (140)
+# Last updated: 29 Aug 2020
 #
 
 # Alignment

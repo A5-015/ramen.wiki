@@ -23,7 +23,7 @@ We can skip this for now
 
 
 ## Literature Review
-See the group library at https://www.zotero.org/groups/2374248/a5-015/library
+See the team library at https://www.zotero.org/groups/2374248/a5-015/library
 
 ## Contact
 We can skip this for now

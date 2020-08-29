@@ -7,8 +7,14 @@
 - https://raft.github.io/
 - http://thesecretlivesofdata.com/raft/
 
+### ESP chip/Arduino related
+- [Getting Started with ESP-NOW (ESP32 with Arduino IDE)](https://randomnerdtutorials.com/esp-now-esp32-arduino-ide/)
+
 ### GitHub features related
 - https://docs.github.com/en/github/managing-your-work-on-github/about-milestones
+
+### More papers
+- [A random broadcast consensus synchronization algorithm for large scale wireless mesh networks](https://ieeexplore.ieee.org/document/6214032)
 
 ## Code beautifying settings
 - Install [Uncrustify](https://github.com/uncrustify/uncrustify)

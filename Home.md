@@ -3,6 +3,8 @@ Short project explanation here
 ## Approach
 Problem explanation and raft stuff
 
+A diagram or flowchart would be nice here
+
 ## Code
 We can skip this for now
 

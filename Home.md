@@ -5,13 +5,10 @@ Problem explanation and raft stuff
 
 A diagram or flowchart would be nice here
 
-## Code
+## Code & Documentation
 We can skip this for now
 
-## Documentation
-We can skip this for now
-
-## Detailed description
+## Detailed Description
 
 ## Roadmap
 - [ ] Build X

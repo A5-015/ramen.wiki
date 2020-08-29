@@ -1,7 +1,7 @@
 Short project explanation here
 
 ## Approach
-Like problem and raft stuff
+Problem explanation and raft stuff
 
 ## Code
 We can skip this for now

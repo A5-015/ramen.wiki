@@ -9,6 +9,9 @@
 
 ### ESP chip/Arduino related
 - [Getting Started with ESP-NOW (ESP32 with Arduino IDE)](https://randomnerdtutorials.com/esp-now-esp32-arduino-ide/)
+- ESP8266 pinout:
+
+![](https://lastminuteengineers.com/wp-content/uploads/arduino/ESP-12E-Development-Board-ESP8266-NodeMCU-Pinout.png)
 
 ### GitHub features related
 - https://docs.github.com/en/github/managing-your-work-on-github/about-milestones

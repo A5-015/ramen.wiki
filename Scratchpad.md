@@ -13,8 +13,8 @@
 ### GitHub features related
 - https://docs.github.com/en/github/managing-your-work-on-github/about-milestones
 
-### PlatformIO installation
-- https://docs.platformio.org/en/latest/integration/ide/atom.html#i-atom
+### PlatformIO installation (vscode)
+- https://docs.platformio.org/en/latest/integration/ide/vscode.html#quick-start
 
 ### More papers
 - [A random broadcast consensus synchronization algorithm for large scale wireless mesh networks](https://ieeexplore.ieee.org/document/6214032)

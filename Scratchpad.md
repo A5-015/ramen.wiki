@@ -1,4 +1,8 @@
 ## Possibly useful links
+### More papers
+- [A random broadcast consensus synchronization algorithm for large scale wireless mesh networks](https://ieeexplore.ieee.org/document/6214032)
+- [Enhanced IEEE 802.11 Power Saving for Multi-Hop Toy-to-Toy Communication](https://github.com/sics-iot/calipso/tree/master/contiki80211) 
+
 ### Documentation related
 - https://embeddedinventor.com/guide-to-configure-doxygen-to-document-c-source-code-for-beginners/
 
@@ -18,6 +22,3 @@
 
 ### PlatformIO installation (vscode)
 - https://docs.platformio.org/en/latest/integration/ide/vscode.html#quick-start
-
-### More papers
-- [A random broadcast consensus synchronization algorithm for large scale wireless mesh networks](https://ieeexplore.ieee.org/document/6214032)

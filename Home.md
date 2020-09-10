@@ -20,6 +20,8 @@ We can skip this for now
 | ----------------- |:--------------------------------------------------------:|
 | 1 September 2020  | [v0.0.1](https://github.com/A5-015/capstone/milestone/1) |
 
+## Meeting Notes
+https://pad.riseup.net/p/5aTF-DXxRlmPUuDvAH4G-keep
 
 ## Literature Review
 See the team library at https://www.zotero.org/groups/2374248/a5-015/library

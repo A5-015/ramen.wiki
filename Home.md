@@ -16,12 +16,7 @@ We can skip this for now
 - [ ] Another item
 
 ## Timeline
-| Deadline          | Milestone                                                |  
-| ----------------- |:--------------------------------------------------------:|
-| 1 September 2020  | [v0.0.1](https://github.com/A5-015/capstone/milestone/1) |
-
-## Meeting Notes
-https://pad.riseup.net/p/5aTF-DXxRlmPUuDvAH4G-keep
+See milestones at https://github.com/A5-015/capstone/milestones
 
 ## Literature Review
 See the team library at https://www.zotero.org/groups/2374248/a5-015/library

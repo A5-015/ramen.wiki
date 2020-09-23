@@ -2,6 +2,7 @@
 ### More papers
 - [A random broadcast consensus synchronization algorithm for large scale wireless mesh networks](https://ieeexplore.ieee.org/document/6214032)
 - [Enhanced IEEE 802.11 Power Saving for Multi-Hop Toy-to-Toy Communication](https://github.com/sics-iot/calipso/tree/master/contiki80211) 
+- https://techjury.net/blog/how-many-iot-devices-are-there/
 
 ### Documentation related
 - https://embeddedinventor.com/guide-to-configure-doxygen-to-document-c-source-code-for-beginners/

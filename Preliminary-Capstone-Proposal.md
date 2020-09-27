@@ -1,4 +1,6 @@
-# Design of a IEEE 802.11 Based WiFi Mesh Network for Low Power IoT Devices
+# Warning: This is an old document and not relevant anymore. It is here for archival purposes.
+
+# Design of an IEEE 802.11 Based WiFi Mesh Network for Low Power IoT Devices
 
 ## Statement of Project Summary
 In this project, we will develop a low cost and highly scalable IEEE 802.11 based WiFi mesh network for low power Internet of Things (IoT) devices. Network simulations will be carried out for testing the preliminary designs and optimizing the mesh network design. Later, the designed mesh network will be implemented as a software library for ESP8266, which is one of the most popular embedded microcontroller units available for building IoT devices. Criteria like speed, ease of use, cost, stability, compatibility with legacy devices, packet loss percentage, and network throughput will be considered while designing the mesh network.

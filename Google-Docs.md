@@ -7,3 +7,4 @@
 
 **Riseup Pads [OLD]**
 -  https://pad.riseup.net/p/nyuadcapstone-keep 
+- https://pad.riseup.net/p/5aTF-DXxRlmPUuDvAH4G-keep

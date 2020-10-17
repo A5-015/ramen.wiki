@@ -1,4 +1,8 @@
-This project  aims to develop  a  resilient  wireless  mesh  network  architecture  coupled with  a  consensus  algorithm  for  low-power  embedded  devices  in  dynamic  topologies,  demonstrated  using  802.11-based ESP8266 board. Criteria such as speed, ease of use, cost, stability, compatibility with legacy devices, packet loss percentage, and network throughput will be considered while designing the mesh network.
+Consensus is a fundamental problem in fault-tolerant distributed systems and involves multiple nodes arriving at a coordinated decision. Reaching a consensus is more challenging if the system is dynamic and in real-time, as is the case with autonomous vehicles and mobile sensor networks. Thus, consensus algorithms ensure that a cluster of devices can cooperatively complete a mission even if the cluster loses its leader. However, if a consensus algorithm is built upon a typical hub-spoke network topology, the algorithm may be rendered useless if the singular network access point fails. 
+
+A mesh network is an alternative, non-hierarchical topology for local networks in which devices can directly communicate amongst themselves without a central network traffic controller. As a result, a mesh network is resilient to a single point of failure. 
+
+Our capstone project aims to implement Raft, a distributed consensus algorithm, atop a mesh network for use in low-power embedded systems. An open-source software library will be developed and prototyped on a printed-circuit board (PCB) with an ESP8266 chip. 
 
 <!--
 

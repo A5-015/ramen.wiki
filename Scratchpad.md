@@ -1,3 +1,9 @@
+## How to update the submodules?
+- `git submodule --init` (only required first time cloning the repo)
+- `git pull --recurse-submodules`
+- `git submodule update --remote --recursive`
+
+
 ## Possibly useful links
 ### More papers
 - [A random broadcast consensus synchronization algorithm for large scale wireless mesh networks](https://ieeexplore.ieee.org/document/6214032)

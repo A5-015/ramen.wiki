@@ -22,6 +22,9 @@ We can skip this for now
 - [ ] Another item
 -->
 
+## TeX Report
+https://www.overleaf.com/read/qvspbyxqfkcj
+
 ## Timeline
 See milestones at https://github.com/A5-015/capstone/milestones
 

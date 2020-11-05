@@ -3,6 +3,8 @@
 - `git pull --recurse-submodules`
 - `git submodule update --remote --recursive`
 
+## Logo
+- https://www.flaticon.com/free-icon/noodles_1046850
 
 ## Possibly useful links
 ### More papers

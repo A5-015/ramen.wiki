@@ -1,4 +1,5 @@
 <!--
+
 graph TD
   battery[9V Battery] --> curr
   curr[INA219 <br> Current Sensor] --> esp[ESP8266]
@@ -12,6 +13,7 @@ graph TD
   pwm --> led4[LED]
   
   esp --> |I2C| oled[0.96 Inch OLED]
+
 -->
 
 

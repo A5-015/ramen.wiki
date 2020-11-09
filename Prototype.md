@@ -25,3 +25,5 @@ graph TD
   
   esp --> |I2C| oled[0.96 Inch OLED]
 ```
+
+Mermaid.js Live Editor: https://mermaid-js.github.io/mermaid-live-editor/

@@ -3,6 +3,8 @@
 - `git pull --recurse-submodules`
 - `git submodule update --remote --recursive`
 
+`git checkout b36cc818db89430b7564d1c56a668937f6dae6ec`
+
 ## Logo
 - https://www.flaticon.com/free-icon/noodles_1046850
 

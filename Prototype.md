@@ -27,10 +27,10 @@ graph TD
 ```
 
 # Parts
-| Part          | I2C Address   | Library | Data Sheet | ESP8266 Tutorial | 
-| ------------- |:------------- | ------- | ---------- | ---------------- |
-| PCA9635 | N/A | https://github.com/RobTillaart/PCA9635 | https://www.nxp.com/docs/en/data-sheet/PCA9635.pdf | https://cdn-learn.adafruit.com/downloads/pdf/16-channel-pwm-servo-driver.pdf|
-| ACS712 | N/A | https://github.com/RobTillaart/ACS712 | https://www.sparkfun.com/datasheets/BreakoutBoards/0712.pdf | https://www.romn.io/2020/05/a-simple-approach-to-measure-acdc.html |
-| MPU-6050 | N/A | https://github.com/ElectronicCats/mpu6050 | https://invensense.tdk.com/wp-content/uploads/2015/02/MPU-6000-Datasheet1.pdf | https://randomnerdtutorials.com/esp8266-nodemcu-mpu-6050-accelerometer-gyroscope-arduino/ |
-| LPS25HB | N/A | https://github.com/pololu/lps-arduino | https://www.st.com/resource/en/datasheet/lps25hb.pdf | N/A |
-| OLED 0.91" | N/A | https://github.com/adafruit/Adafruit_SSD1306 | https://www.mcielectronics.cl/website_MCI/static/documents/0.91inch_OLED_Module_User_Manual_EN.pdf | https://www.instructables.com/OLED-I2C-Display-ArduinoNodeMCU-Tutorial/ |
+| Part          | I2C Address   | Vin  | Library | Data Sheet | ESP8266 Tutorial | 
+| ------------- |:------------- | ---- | ------- | ---------- | ---------------- |
+| PCA9635 | N/A | N/A | https://github.com/RobTillaart/PCA9635 | https://www.nxp.com/docs/en/data-sheet/PCA9635.pdf | https://cdn-learn.adafruit.com/downloads/pdf/16-channel-pwm-servo-driver.pdf|
+| ACS712 | N/A | N/A | https://github.com/RobTillaart/ACS712 | https://www.sparkfun.com/datasheets/BreakoutBoards/0712.pdf | https://www.romn.io/2020/05/a-simple-approach-to-measure-acdc.html |
+| MPU-6050 | N/A | N/A | https://github.com/ElectronicCats/mpu6050 | https://invensense.tdk.com/wp-content/uploads/2015/02/MPU-6000-Datasheet1.pdf | https://randomnerdtutorials.com/esp8266-nodemcu-mpu-6050-accelerometer-gyroscope-arduino/ |
+| LPS25HB | N/A | N/A | https://github.com/pololu/lps-arduino | https://www.st.com/resource/en/datasheet/lps25hb.pdf | N/A |
+| OLED 0.91" | 0x3C | 3.3~5v | https://github.com/adafruit/Adafruit_SSD1306 | https://www.buydisplay.com/download/manual/ER-OLED0.91-1_Series_Datasheet.pdf | https://www.instructables.com/OLED-I2C-Display-ArduinoNodeMCU-Tutorial/ |

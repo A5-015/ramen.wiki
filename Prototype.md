@@ -29,9 +29,10 @@ graph TD
 # Parts
 | Part          | Pins    | I2C Address   | Vin      | Library | Data Sheet | ESP8266 Tutorial | 
 | ------------- |-------- | ------------- | -------- | ------- | ---------- | ---------------- |
-| PCA9635       | I2C     | 0x0 to 0x7F   | 2.3~5.5v | https://github.com/RobTillaart/PCA9635 | https://www.nxp.com/docs/en/data-sheet/PCA9635.pdf | https://cdn-learn.adafruit.com/downloads/pdf/16-channel-pwm-servo-driver.pdf|
+| PCA9635       | I2C (19 and 20)     | 0x0 to 0x7F   | 2.3~5.5v | https://github.com/RobTillaart/PCA9635 | https://www.nxp.com/docs/en/data-sheet/PCA9635.pdf | https://cdn-learn.adafruit.com/downloads/pdf/16-channel-pwm-servo-driver.pdf|
 | ACS712        | ADC (2) | N/A           | 4.5~5.5v | https://github.com/RobTillaart/ACS712 | https://www.sparkfun.com/datasheets/BreakoutBoards/0712.pdf | https://www.romn.io/2020/05/a-simple-approach-to-measure-acdc.html |
-| MPU-6050      | I2C     | (AD0 = 0 > 0x68) or (AD0 = 1 > 0x69) | 2.37~3.46v | https://github.com/ElectronicCats/mpu6050 | https://invensense.tdk.com/wp-content/uploads/2015/02/MPU-6000-Datasheet1.pdf | https://randomnerdtutorials.com/esp8266-nodemcu-mpu-6050-accelerometer-gyroscope-arduino/ |
-| LPS25HB       | I2C     | (SA0 = 0 > 0x5C) or (SA0 = 1 > 0x5D)     | -0.3~4.8v | https://github.com/pololu/lps-arduino | https://www.st.com/resource/en/datasheet/lps25hb.pdf | N/A |
-| OLED 0.91"    | I2C     | 0x3C | 3.3~5v | https://github.com/adafruit/Adafruit_SSD1306 | https://www.buydisplay.com/download/manual/ER-OLED0.91-1_Series_Datasheet.pdf | https://www.instructables.com/OLED-I2C-Display-ArduinoNodeMCU-Tutorial/ |
+| MPU-6050      | I2C (19 and 20)     | (AD0 = 0 > 0x68) or (AD0 = 1 > 0x69) | 2.37~3.46v | https://github.com/ElectronicCats/mpu6050 | https://invensense.tdk.com/wp-content/uploads/2015/02/MPU-6000-Datasheet1.pdf | https://randomnerdtutorials.com/esp8266-nodemcu-mpu-6050-accelerometer-gyroscope-arduino/ |
+| LPS25HB       | I2C (19 and 20)     | (SA0 = 0 > 0x5C) or (SA0 = 1 > 0x5D)     | -0.3~4.8v | https://github.com/pololu/lps-arduino | https://www.st.com/resource/en/datasheet/lps25hb.pdf | N/A |
+| OLED 0.91"    | I2C (19 and 20)     | 0x3C | 3.3~5v | https://github.com/adafruit/Adafruit_SSD1306 | https://www.buydisplay.com/download/manual/ER-OLED0.91-1_Series_Datasheet.pdf | https://www.instructables.com/OLED-I2C-Display-ArduinoNodeMCU-Tutorial/ |
 | 1291 (Battery Holder) | N/A | N/A | N/A | N/A | https://www.alliedelec.com/m/d/bf82d2027fd113b1f5ed6a8032a62ade.pdf | N/A |
+| FDC6330L      | 17, 7, 11, 12| N/A | 3~20v (Control voltage = 1.5~9v | 

@@ -36,3 +36,4 @@ graph TD
 | OLED 0.91"    | I2C (19 and 20)     | 0x3C | 3.3~5v | https://github.com/adafruit/Adafruit_SSD1306 | https://www.buydisplay.com/download/manual/ER-OLED0.91-1_Series_Datasheet.pdf | https://www.instructables.com/OLED-I2C-Display-ArduinoNodeMCU-Tutorial/ |
 | 1291 (Battery Holder) | N/A | N/A | N/A | N/A | https://www.alliedelec.com/m/d/bf82d2027fd113b1f5ed6a8032a62ade.pdf | N/A |
 | FDC6330L      | 17, 7, 11, 12| N/A | 3~20v (Control voltage = 1.5-9v) | N/A | N/A | N/A |
+| AMS1117       | N/A | N/A | N/A | N/A | http://www.ams-semitech.com/attachments/File/AMS1117_20120314.pdf | N/A |

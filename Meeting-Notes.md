@@ -1,4 +1,7 @@
 ## 2021
+### February 14
+- Had a meeting with mentors
+
 ### February 11
 - Worked on placing PCB components to their physical locations on the board
 

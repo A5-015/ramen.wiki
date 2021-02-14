@@ -1,4 +1,7 @@
 ## 2021
+### February 11
+- Worked on placing PCB components to their physical locations on the board
+
 ### February 8
 - Worked on completing the connections between the modules in the PCB design
 
